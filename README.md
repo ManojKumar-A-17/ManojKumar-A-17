@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm Naveen A
+# 👋 Hi, I'm Manojkumar A
 
 <div align="center">
 
